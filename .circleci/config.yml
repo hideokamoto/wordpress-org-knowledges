@@ -1,6 +1,10 @@
 version: 2.1
 
 jobs:
+  # Required status check on main. Renovate PRs merge once this passes.
+  all-tests-passed:
+    type: no-op
+
   plugin-checks:
     docker:
       - image: cimg/node:22.23.5
@@ -32,3 +36,6 @@ workflows:
   plugin:
     jobs:
       - plugin-checks
+      - all-tests-passed:
+          requires:
+            - plugin-checks
