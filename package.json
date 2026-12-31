@@ -5,7 +5,7 @@
   "description": "Claude plugin bundle: WordPress developer documentation search (MCP server and Agent Skills)",
   "license": "MIT",
   "engines": {
-    "node": ">=20.0.0"
+    "node": "^22.0.0 || ^24.0.0 || >=26.0.0"
   },
   "scripts": {
     "verify:plugin": "node scripts/verify-plugin.mjs"
