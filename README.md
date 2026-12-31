@@ -29,7 +29,7 @@ On Claude Code versions older than 2.1.275, add the marketplace first:
 /plugin install wordpress-org-knowledges@wordpress-org-knowledges
 ```
 
-The plugin needs Node.js 20 or later on your `PATH` for the MCP server, and Python 3 as `python3` for the two Agent Skills. When Claude Code installs the plugin, it installs the server's npm dependencies from the lockfile in this repository, so there is no separate build or `npx` download.
+The plugin needs Node.js 22.x, 24.x, or 26.x and later on your `PATH` for the MCP server, and Python 3 as `python3` for the two Agent Skills. When Claude Code installs the plugin, it installs the server's npm dependencies from the lockfile in this repository, so there is no separate build or `npx` download.
 
 ### For Kiro IDE Users
 
